@@ -6,7 +6,7 @@ Ein Dashboard zum Bitcoin-Zyklus: Konsens aus vielen Messgeräten, Lage auf eine
 
 ## Ansehen
 
-Nach dem Einschalten von GitHub Pages: `https://mmerk63.github.io/btc-dashboard/`
+Nach dem Einschalten von GitHub Pages: `https://<dein-name>.github.io/btc-dashboard/`
 
 ## Daten und Quellen
 
@@ -14,4 +14,4 @@ Die Quellen stehen vollständig in der Fußzeile des Dashboards. Unter anderem: 
 
 ## Stand
 
-Diese Fassung ist ein Schnappschuss. Sie wird nur aktualisiert, wenn neue Dateien hochgeladen werden.
+Diese Fassung ist ein Schnappschuss vom 31.12.2026. Sie wird nur aktualisiert, wenn neue Dateien hochgeladen werden.
