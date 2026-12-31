@@ -6,7 +6,7 @@ Ein Dashboard zum Bitcoin-Zyklus: Konsens aus vielen Messgeräten, Lage auf eine
 
 ## Ansehen
 
-Nach dem Einschalten von GitHub Pages: `https://<dein-name>.github.io/btc-dashboard/`
+Nach dem Einschalten von GitHub Pages: `https://mmerk63.github.io/btc-dashboard/`
 
 ## Daten und Quellen
 
